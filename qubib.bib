@@ -5568,7 +5568,9 @@ pages[normalize_page_numbers]
   issn         = {1745-2481},
   doi          = {10.1038/s41567-023-02042-2},
   url          = {https://arxiv.org/pdf/2201.09866},
-  publisher    = {Springer Science and Business Media LLC}
+  publisher    = {Springer Science and Business Media LLC},
+  archivePrefix= {arXiv},
+  eprint       = {2201.09866}
 }
 
 @article{BMPR00new,
@@ -11819,7 +11821,7 @@ pages[normalize_page_numbers]
   title        = {Quantum certification and benchmarking},
   journal      = {Nature Reviews Physics},
   year         = 2020,
-  month        = {Jul},
+  month        = {7},
   day          = 01,
   volume       = 2,
   number       = 7,
@@ -11827,7 +11829,9 @@ pages[normalize_page_numbers]
   abstract     = {With the rapid development of quantum technologies, a pressing need has emerged for a wide array of tools for the certification and characterization of quantum devices. Such tools are critical because the powerful applications of quantum information science will only be realized if stringent levels of precision of components can be reached and their functioning guaranteed. This Technical Review provides a brief overview of the known characterization methods for certification, benchmarking and tomographic reconstruction of quantum states and processes, and outlines their applications in quantum computing, simulation and communication.},
   issn         = {2522-5820},
   doi          = {10.1038/s42254-020-0186-4},
-  url          = {https://doi.org/10.1038/s42254-020-0186-4}
+  url          = {https://doi.org/10.1038/s42254-020-0186-4},
+  archivePrefix= {arXiv},
+  eprint       = {1910.06343}
 }
 
 @misc{EJ96notes,
@@ -16350,12 +16354,15 @@ pages[normalize_page_numbers]
 @article{HBMB21power,
   title        = {Power of data in quantum machine learning},
   author       = {Huang, Hsin-Yuan and Broughton, Michael and Mohseni, Masoud and Babbush, Ryan and Boixo, Sergio and Neven, Hartmut and McClean, Jarrod R},
-  journal      = {Nature communications},
+  journal      = {Nature Communications},
   volume       = 12,
   number       = 1,
-  pages        = {1--9},
+  pages        = {2631},
   year         = 2021,
-  publisher    = {Nature Publishing Group}
+  publisher    = {Nature Publishing Group},
+  doi          = {10.1038/s41467-021-22539-9},
+  archivePrefix= {arXiv},
+  eprint       = {2011.01938}
 }
 
 @article{HC67quantification,
@@ -17226,14 +17233,18 @@ pages[normalize_page_numbers]
 @article{HPS24certifying,
   author       = {Huang, Hsin-Yuan and Preskill, John and Soleimanifar, Mehdi},
   title        = {Certifying Almost All Quantum States With Few Single-Qubit Measurements},
-  journal      = {CoRR},
-  year         = 2024,
+  journal      = {Nature Physics},
+  year         = {2025},
   url          = {http://arxiv.org/abs/2404.07281v1},
   abstract     = {Certifying that an n-qubit state synthesized in the lab is close to the target state is a fundamental task in quantum information science. However, existing rigorous protocols either require deep quantum circuits or exponentially many single-qubit measurements. In this work, we prove that almost all n-qubit target states, including those with exponential circuit complexity, can be certified from only O(n^2) single-qubit measurements. This result is established by a new technique that relates certification to the mixing time of a random walk. Our protocol has applications for benchmarking quantum systems, for optimizing quantum circuits to generate a desired target state, and for learning and verifying neural networks, tensor networks, and various other representations of quantum states using only single-qubit measurements. We show that such verified representations can be used to efficiently predict highly non-local properties that would otherwise require an exponential number of measurements. We demonstrate these applications in numerical experiments with up to 120 qubits, and observe advantage over existing methods such as cross-entropy benchmarking (XEB).},
   archivePrefix= {arXiv},
   eprint       = {2404.07281},
   primaryClass = {quant-ph},
-  file         = {~/bibliotheca/capsa/HPS24certifying.pdf}
+  file         = {~/bibliotheca/capsa/HPS24certifying.pdf},
+  volume       = {21},
+  number       = {11},
+  pages        = {1834--1841},
+  doi          = {10.1038/s41567-025-03025-1}
 }
 
 @article{HPZ92quantum,
@@ -30488,11 +30499,17 @@ pages[normalize_page_numbers]
   Year         = 1983
 }
 
-@Article{SEM22classical,
-  author       = {Schreiber, Franz J. and Eisert, Jens and Meyer, Johannes Jakob},
-  title        = {Classical surrogates for quantum learning models},
-  journal      = {arxiv:2206.11740},
-  year         = 2022
+@article{SEM23classical,
+  author       = {Franz J. Schreiber and Jens Eisert and Johannes Jakob Meyer},
+  title        = {{Classical surrogates for quantum learning models}},
+  journal      = {Physical Review Letters},
+  volume       = {131},
+  pages        = {100803},
+  year         = {2023},
+  doi          = {10.1103/PhysRevLett.131.100803},
+  eprint       = {2206.11740},
+  archivePrefix= {arXiv},
+  ids          = {SEM22classical}
 }
 
 @misc{SF00z,
@@ -31062,16 +31079,19 @@ pages[normalize_page_numbers]
 }
 
 @article{SRJG23potential,
-  author       = {Sweke, Ryan and Recio, Erik and Jerbi, Sofiene and Gil-Fuster, Elies and Fuller, Bryce and Eisert, Jens and Meyer, Johannes Jakob},
+  author       = {Sweke, Ryan and Recio-Armengol, Erik and Jerbi, Sofiene and Gil-Fuster, Elies and Fuller, Bryce and Eisert, Jens and Meyer, Johannes Jakob},
   title        = {Potential and Limitations of Random Fourier Features for Dequantizing Quantum Machine Learning},
-  journal      = {CoRR},
-  year         = 2023,
+  journal      = {Quantum},
+  year         = {2025},
   url          = {http://arxiv.org/abs/2309.11647v1},
   abstract     = {Quantum machine learning is arguably one of the most explored applications of near-term quantum devices. Much focus has been put on notions of variational quantum machine learning where parameterized quantum circuits (PQCs) are used as learning models. These PQC models have a rich structure which suggests that they might be amenable to efficient dequantization via random Fourier features (RFF). In this work, we establish necessary and sufficient conditions under which RFF does indeed provide an efficient dequantization of variational quantum machine learning for regression. We build on these insights to make concrete suggestions for PQC architecture design, and to identify structures which are necessary for a regression problem to admit a potential quantum advantage via PQC based optimization.},
   archivePrefix= {arXiv},
   eprint       = {2309.11647},
   primaryClass = {quant-ph},
-  file         = {~/bibliotheca/capsa/SRJG23potential.pdf}
+  file         = {~/bibliotheca/capsa/SRJG23potential.pdf},
+  volume       = {9},
+  pages        = {1640},
+  doi          = {10.22331/q-2025-02-20-1640}
 }
 
 @misc{SRS06better,
@@ -34668,14 +34688,18 @@ pages[normalize_page_numbers]
 @article{WLKD24agnostic,
   author       = {Wadhwa, Chirag and Lewis, Laura and Kashefi, Elham and Doosti, Mina},
   title        = {Agnostic Process Tomography},
-  journal      = {CoRR},
-  year         = 2024,
+  journal      = {PRX Quantum},
+  year         = {2025},
   url          = {http://arxiv.org/abs/2410.11957v1},
   abstract     = {Characterizing a quantum system by learning its state or evolution is a fundamental problem in quantum physics and learning theory with a myriad of applications. Recently, as a new approach to this problem, the task of agnostic state tomography was defined, in which one aims to approximate an arbitrary quantum state by a simpler one in a given class. Generalizing this notion to quantum processes, we initiate the study of agnostic process tomography: given query access to an unknown quantum channel $\Phi$ and a known concept class $\mathcal{C}$ of channels, output a quantum channel that approximates $\Phi$ as well as any channel in the concept class $\mathcal{C}$, up to some error. In this work, we propose several natural applications for this new task in quantum machine learning, quantum metrology, classical simulation, and error mitigation. In addition, we give efficient agnostic process tomography algorithms for a wide variety of concept classes, including Pauli strings, Pauli channels, quantum junta channels, low-degree channels, and a class of channels produced by $\mathsf{QAC}^0$ circuits. The main technical tool we use is Pauli spectrum analysis of operators and superoperators. We also prove that, using ancilla qubits, any agnostic state tomography algorithm can be extended to one solving agnostic process tomography for a compatible concept class of unitaries, immediately giving us efficient agnostic learning algorithms for Clifford circuits, Clifford circuits with few T gates, and circuits consisting of a tensor product of single-qubit gates. Together, our results provide insight into the conditions and new algorithms necessary to extend the learnability of a concept class from the standard tomographic setting to the agnostic one.},
   archivePrefix= {arXiv},
   eprint       = {2410.11957},
   primaryClass = {quant-ph},
-  file         = {~/bibliotheca/capsa/WLKD24agnostic.pdf}
+  file         = {~/bibliotheca/capsa/WLKD24agnostic.pdf},
+  volume       = {6},
+  number       = {4},
+  pages        = {040371},
+  doi          = {10.1103/q2nb-zg9m}
 }
 
 @article{WLN05geometric,
@@ -35327,7 +35351,7 @@ pages[normalize_page_numbers]
 
 @article{YKO25verifiable,
   author       = {Yang, Bo and Kashefi, Elham and Ollivier, Harold},
-  title        = {Verifiable Blind Observable Estimation: a Composably Secure Protocol for Near-Term Quantum Advantage Tasks},
+  title        = {Verifiable Blind Observable Estimation},
   journal      = {CoRR},
   year         = 2025,
   url          = {http://arxiv.org/abs/2510.08548v1},
@@ -36749,16 +36773,18 @@ pages[normalize_page_numbers]
   primaryClass = {quant-ph},
 }
 
-@article{HADM23quantum-utility,
+@inproceedings{HADM23quantum-utility,
   author       = {Herrmann, Nils and Arya, Daanish and Doherty, Marcus W. and Mingare, Angus and Pillay, Jason C. and Preis, Florian and Prestel, Stefan},
   title        = {Quantum Utility -- Definition and Assessment of a Practical Quantum Advantage},
-  journal      = {CoRR},
   year         = 2023,
   url          = {http://arxiv.org/abs/2303.02138v2},
   abstract     = {Several benchmarks have been proposed to holistically measure quantum computing performance. While some have focused on the end user's perspective (e.g., in application-oriented benchmarks), the real industrial value taking into account the physical footprint of the quantum processor are not discussed. Different use-cases come with different requirements for size, weight, power consumption, or data privacy while demanding to surpass certain thresholds of fidelity, speed, problem size, or precision. This paper aims to incorporate these characteristics into a concept coined quantum utility, which demonstrates the effectiveness and practicality of quantum computers for various applications where quantum advantage -- defined as either being faster, more accurate, or demanding less energy -- is achieved over a classical machine of similar size, weight, and cost. To successively pursue quantum utility, a level-based classification scheme -- constituted as application readiness levels (ARLs) -- as well as extended classification labels are introduced. These are demonstratively applied to different quantum applications from the fields of quantum chemistry, quantum simulation, quantum machine learning, and data analysis followed by a brief discussion.},
   archivePrefix= {arXiv},
   eprint       = {2303.02138},
   primaryClass = {quant-ph},
+  booktitle    = {2023 IEEE International Conference on Quantum Software (QSW)},
+  pages        = {162--174},
+  doi          = {10.1109/QSW59989.2023.00028}
 }
 
 @article{PLSM23robust,
@@ -36800,13 +36826,17 @@ pages[normalize_page_numbers]
 @article{TWCH22exponential,
   author       = {Thanasilp, Supanut and Wang, Samson and Cerezo, M. and Holmes, Zo{\"e}},
   title        = {Exponential Concentration in Quantum Kernel Methods},
-  journal      = {CoRR},
-  year         = 2022,
+  journal      = {Nature Communications},
+  year         = {2024},
   url          = {http://arxiv.org/abs/2208.11060v2},
   abstract     = {Kernel methods in Quantum Machine Learning (QML) have recently gained significant attention as a potential candidate for achieving a quantum advantage in data analysis. Among other attractive properties, when training a kernel-based model one is guaranteed to find the optimal model's parameters due to the convexity of the training landscape. However, this is based on the assumption that the quantum kernel can be efficiently obtained from quantum hardware. In this work we study the performance of quantum kernel models from the perspective of the resources needed to accurately estimate kernel values. We show that, under certain conditions, values of quantum kernels over different input data can be exponentially concentrated (in the number of qubits) towards some fixed value. Thus on training with a polynomial number of measurements, one ends up with a trivial model where the predictions on unseen inputs are independent of the input data. We identify four sources that can lead to concentration including: expressivity of data embedding, global measurements, entanglement and noise. For each source, an associated concentration bound of quantum kernels is analytically derived. Lastly, we show that when dealing with classical data, training a parametrized data embedding with a kernel alignment method is also susceptible to exponential concentration. Our results are verified through numerical simulations for several QML tasks. Altogether, we provide guidelines indicating that certain features should be avoided to ensure the efficient evaluation of quantum kernels and so the performance of quantum kernel methods.},
   archivePrefix= {arXiv},
   eprint       = {2208.11060},
   primaryClass = {quant-ph},
+  volume       = {15},
+  number       = {1},
+  pages        = {5200},
+  doi          = {10.1038/s41467-024-49287-w}
 }
 
 @article{AMCH25quantum,
@@ -36846,6 +36876,8 @@ pages[normalize_page_numbers]
   doi          = {10.1038/s41467-024-45882-z},
   url          = {http://dx.doi.org/10.1038/s41467-024-45882-z},
   DATE_ADDED   = {Sun Nov 29 09:01:23 2026},
+  archivePrefix= {arXiv},
+  eprint       = {2306.13461}
 }
 
 @article{KGJE26provable,
@@ -36859,4 +36891,627 @@ pages[normalize_page_numbers]
   eprint       = {2610.02145},
   primaryClass = {quant-ph},
   file         = {~/bibliotheca/capsa/KGJE26provable.pdf}
+}
+
+% Merged from the QMAX proposal bibliography (qmax.bib), 2026-12-09
+
+@online{K26quantum,
+  editor       = {Elham Kashefi},
+  title        = {Quantum Algorithmic Primitives Atlas},
+  version      = {0.4},
+  date         = {2026-10-27},
+  note         = {CC BY 4.0},
+  url          = {https://elhamkashefi.github.io/primitives-atlas/}
+}
+
+@manual{X25quantum,
+  author       = {{XPRIZE}},
+  title        = {Quantum Applications Competition Guidelines},
+  version      = {6.0},
+  date         = {2025-12-15},
+  year         = {2025},
+  url          = {https://assets-us-01.kc-usercontent.com/9bc15d1f-8a5c-007d-b507-e3496e85af86/c3118fb2-7431-4d17-9845-dc8aa11ae426/XPRIZE%20Quantum%20Applications%20Competition%20Guidelines_V.06.pdf}
+}
+
+@misc{ADK23unifying,
+  author       = {Armando Angrisani and Mina Doosti and Elham Kashefi},
+  title        = {{A unifying framework for differentially private quantum algorithms}},
+  year         = {2023},
+  eprint       = {2307.04733},
+  archivePrefix= {arXiv}
+}
+
+@article{AMRC26simulating,
+  author       = {Armando Angrisani and Antonio A. Mele and Manuel S. Rudolph and M. Cerezo and Zoë Holmes},
+  title        = {{Simulating Quantum Circuits with Arbitrary Local Noise Using Pauli Propagation}},
+  journal      = {PRX Quantum},
+  volume       = {7},
+  pages        = {020313},
+  year         = {2026},
+  eprint       = {2501.13101},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/fb28-wlv2}
+}
+
+@article{CBP21spectral,
+  author       = {Abdulkadir Canatar and Blake Bordelon and Cengiz Pehlevan},
+  title        = {{Spectral bias and task-model alignment explain generalization in kernel regression and infinitely wide neural networks}},
+  journal      = {Nature Communications},
+  volume       = {12},
+  pages        = {2914},
+  year         = {2021},
+  eprint       = {2006.13198},
+  archivePrefix= {arXiv},
+  doi          = {10.1038/s41467-021-23103-1}
+}
+
+@article{CEHI26interactive,
+  author       = {Matthias C. Caro and Jens Eisert and Marcel Hinsche and Marios Ioannou and Alexander Nietner and Ryan Sweke},
+  title        = {{Interactive proofs for verifying (quantum) learning and testing}},
+  journal      = {Quantum},
+  volume       = {10},
+  pages        = {2239},
+  year         = {2026},
+  eprint       = {2410.23969},
+  archivePrefix= {arXiv},
+  doi          = {10.22331/q-2026-10-20-2239}
+}
+
+@article{CCK22continuous,
+  author       = {Ieva Čepaitė and Brian Coyle and Elham Kashefi},
+  title        = {{A Continuous Variable Born Machine}},
+  year         = {2022},
+  eprint       = {2011.00904},
+  archivePrefix= {arXiv},
+  doi          = {10.1007/s42484-022-00063-3},
+  journal      = {Quantum Machine Intelligence},
+  volume       = {4},
+  pages        = {6}
+}
+
+@misc{DYHB26error,
+  author       = {Marine Demarty and Bo Yang and Kenza Hammam and Pauline Besserve},
+  title        = {{Error-mitigation aware benchmarking strategy for quantum optimization problems}},
+  year         = {2026},
+  eprint       = {2601.18680},
+  archivePrefix= {arXiv}
+}
+
+@article{FCA23modular,
+  author       = {Davide Ferrari and Stefano Carretta and Michele Amoretti},
+  title        = {{A Modular Quantum Compilation Framework for Distributed Quantum Computing}},
+  journal      = {IEEE Transactions on Quantum Engineering},
+  volume       = {4},
+  pages        = {2500213},
+  year         = {2023},
+  eprint       = {2305.02969},
+  archivePrefix= {arXiv},
+  doi          = {10.1109/TQE.2023.3303935}
+}
+
+@misc{GNBS26approximate,
+  author       = {Elies Gil-Fuster and Matan Ninio and Lennart Bittel and Yishai Shimoni and Jens Eisert and Stefan Woerner and Almudena Carrera Vázquez},
+  title        = {{Approximate sampling from decoded quantum interferometry via Markov chain Monte Carlo methods}},
+  year         = {2026},
+  eprint       = {2607.28120},
+  archivePrefix= {arXiv}
+}
+
+@misc{GSJE26optimal,
+  author       = {Elies Gil-Fuster and Seongwook Shin and Sofiene Jerbi and Jens Eisert and Maximilian J. Kramer},
+  title        = {{Optimal algorithmic complexity of inference in quantum kernel methods}},
+  year         = {2026},
+  eprint       = {2604.15214},
+  archivePrefix= {arXiv}
+}
+
+@misc{HCMG25born,
+  author       = {Mario Herrero-Gonzalez and Brian Coyle and Kieran McDowall and Ross Grassie and Sjoerd Beentjes and Ava Khamseh and Elham Kashefi},
+  title        = {{The Born ultimatum: conditions for classical surrogation of quantum generative models with correlators}},
+  year         = {2025},
+  eprint       = {2511.01845},
+  archivePrefix= {arXiv}
+}
+
+@misc{K26scalable,
+  author       = {Iordanis Kerenidis},
+  title        = {{Scalable Quantum Machine Learning: Trainability, Expressivity and Efficiency}},
+  year         = {2026},
+  eprint       = {2607.24014},
+  archivePrefix= {arXiv}
+}
+
+@misc{KSPW25universality,
+  author       = {Andrii Kurkin and Kevin Shen and Susanne Pielawa and Hao Wang and Vedran Dunjko},
+  title        = {{Universality and kernel-adaptive training for classically trained, quantum-deployed generative models}},
+  year         = {2025},
+  eprint       = {2510.08476},
+  archivePrefix= {arXiv}
+}
+
+@misc{KCKB26universality,
+  author       = {Andrii Kurkin and Ulysse Chabaud and Zoltán Kolarovszki and Bence Bakó and Zoltán Zimborás and Vedran Dunjko},
+  title        = {Universality of Classically Trainable, Quantum-Deployed Boson-Sampling Generative Models},
+  year         = {2026},
+  eprint       = {2603.11014},
+  archivePrefix= {arXiv}
+}
+
+@article{LLLY24towards,
+  author       = {Junyu Liu and Minzhao Liu and Jin-Peng Liu and Ziyu Ye and Yunfei Wang and Yuri Alexeev and Jens Eisert and Liang Jiang},
+  title        = {{Towards provably efficient quantum algorithms for large-scale machine-learning models}},
+  journal      = {Nature Communications},
+  volume       = {15},
+  pages        = {434},
+  year         = {2024},
+  doi          = {10.1038/s41467-023-43957-x},
+  eprint       = {2303.03428},
+  url          = {https://www.nature.com/articles/s41467-023-43957-x},
+  archivePrefix= {arXiv}
+}
+
+@article{LGM10memory,
+  author       = {Cosmo Lupo and Vittorio Giovannetti and Stefano Mancini},
+  title        = {{Memory effects in attenuation and amplification quantum processes}},
+  journal      = {Physical Review A},
+  volume       = {82},
+  pages        = {032312},
+  year         = {2010},
+  eprint       = {1005.2878},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/PhysRevA.82.032312}
+}
+
+@article{MDJV24classification,
+  author       = {Aikaterini Mandilara and Babette Dellen and Uwe Jaekel and Themistoklis Valtinos and Dimitris Syvridis},
+  title        = {{Classification of data with a qudit, a geometric approach}},
+  journal      = {Quantum Machine Intelligence},
+  volume       = {6},
+  pages        = {17},
+  year         = {2024},
+  url          = {https://link.springer.com/article/10.1007/s42484-024-00146-3},
+  eprint       = {2307.14060},
+  archivePrefix= {arXiv},
+  doi          = {10.1007/s42484-024-00146-3}
+}
+
+@article{MPS26learning,
+  author       = {Aikaterini Mandilara and Aristeides D. Papadopoulos and Dimitris Syvridis},
+  title        = {{Learning quantum kernels with continuous-variable optical circuits}},
+  journal      = {Machine Learning: Science and Technology},
+  volume       = {7},
+  pages        = {035061},
+  year         = {2026},
+  eprint       = {2509.12072},
+  archivePrefix= {arXiv},
+  doi          = {10.1088/2632-2153/ae7baf}
+}
+
+@misc{MTSC26optimal,
+  author       = {Aikaterini Mandilara and Antonia Tsili and Dimitris Syvridis and Konstantinos Christodoulopoulos},
+  title        = {{Optimal Entanglement Routing in Quantum Repeater Chains: Beyond Fixed Operation Order and Purification Schedule}},
+  year         = {2026},
+  eprint       = {2609.37206},
+  archivePrefix= {arXiv}
+}
+
+@article{MMTS25enhancing,
+  author       = {Georgios Maragkopoulos and Aikaterini Mandilara and Antonia Tsili and Dimitris Syvridis},
+  title        = {{Enhancing the performance of variational quantum classifiers with hybrid autoencoders}},
+  journal      = {Quantum Information Processing},
+  volume       = {24},
+  pages        = {244},
+  year         = {2025},
+  url          = {https://link.springer.com/article/10.1007/s11128-025-04864-w},
+  eprint       = {2409.03350},
+  archivePrefix= {arXiv},
+  doi          = {10.1007/s11128-025-04864-w}
+}
+
+@article{MMKS26quantum,
+  author       = {Georgios Maragkopoulos and Aikaterini Mandilara and Ralntion Komini and Dimitris Syvridis},
+  title        = {{Quantum-inspired unitary pooling for multispectral satellite image classification}},
+  journal      = {Quantum Machine Intelligence},
+  volume       = {8},
+  pages        = {88},
+  year         = {2026},
+  eprint       = {2603.15522},
+  archivePrefix= {arXiv},
+  doi          = {10.1007/s42484-026-00429-x}
+}
+
+@misc{MGD24bounded,
+  author       = {Simon Marshall and Casper Gyurik and Vedran Dunjko},
+  title        = {{On Bounded Advice Classes}},
+  year         = {2024},
+  eprint       = {2405.18155},
+  archivePrefix= {arXiv}
+}
+
+@misc{MAF24realizing,
+  author       = {Mekena Metcalf and Pablo Andrés-Martínez and Nathan Fitzpatrick},
+  title        = {{Realizing Quantum Kernel Models at Scale with Matrix Product State Simulation}},
+  year         = {2024},
+  eprint       = {2411.09336},
+  archivePrefix= {arXiv}
+}
+
+@article{MSLR26logical,
+  author       = {James Mills and Adithya Sireesh and Dominik Leichtle and Joschka Roffe and Elham Kashefi},
+  title        = {{Logical accreditation: a framework for efficient certification of fault-tolerant computations}},
+  year         = {2026},
+  eprint       = {2508.05523},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/7pj4-gcbq},
+  journal      = {PRX Quantum},
+  volume       = {7},
+  pages        = {033053}
+}
+
+@article{MGD26exponential,
+  author       = {Riccardo Molteni and Casper Gyurik and Vedran Dunjko},
+  title        = {{Exponential quantum advantages in learning quantum observables from classical data}},
+  year         = {2026},
+  eprint       = {2405.02027},
+  archivePrefix= {arXiv},
+  doi          = {10.1038/s41534-025-01162-2},
+  journal      = {npj Quantum Information},
+  volume       = {12},
+  pages        = {19}
+}
+
+@article{MPYC25photonic,
+  author       = {Léo Monbroussou and Beatrice Polacchi and Verena Yacoub and Eugenio Caruccio and Giovanni Rodari and Francesco Hoch and Gonzalo Carvacho and Nicolò Spagnolo and Taira Giordani and Mattia Bossi and Abhiram Rajan and Niki Di Giano and Riccardo Albiero and Francesco Ceccarelli and Roberto Osellame and Elham Kashefi and Fabio Sciarrino},
+  title        = {{Photonic Quantum Convolutional Neural Networks with Adaptive State Injection}},
+  year         = {2025},
+  eprint       = {2504.20989},
+  archivePrefix= {arXiv},
+  doi          = {10.1117/1.AP.7.6.066012},
+  journal      = {Advanced Photonics},
+  volume       = {7},
+  number       = {6},
+  pages        = {066012}
+}
+
+@article{MMTY25toward,
+  author       = {Léo Monbroussou and Eliott Z. Mamon and Hugo Thomas and Verena Yacoub and Ulysse Chabaud and Elham Kashefi},
+  title        = {{Toward quantum advantage with photonic state injection}},
+  journal      = {Physical Review Research},
+  year         = {2025},
+  doi          = {10.1103/PhysRevResearch.7.033051},
+  eprint       = {2410.01572},
+  archivePrefix= {arXiv}
+}
+
+@misc{MLWG25subspace,
+  author       = {Léo Monbroussou and Jonas Landman and Letao Wang and Alex B. Grilo and Elham Kashefi},
+  title        = {{Subspace preserving quantum convolutional neural network architectures}},
+  howpublished = {Quantum Sci. Technol. , :10.1088/2058-9565/adbf43},
+  year         = {2025},
+  doi          = {10.1088/2058-9565/adbf43},
+  eprint       = {2409.18918},
+  archivePrefix= {arXiv}
+}
+
+@article{MMLG25trainability,
+  author       = {Léo Monbroussou and Eliott Z. Mamon and Jonas Landman and Alex B. Grilo and Romain Kukla and Elham Kashefi},
+  title        = {{Trainability and expressivity of Hamming-weight preserving quantum circuits for machine learning}},
+  journal      = {Quantum},
+  volume       = {9},
+  pages        = {1745},
+  year         = {2025},
+  eprint       = {2309.15547},
+  archivePrefix= {arXiv},
+  doi          = {10.22331/q-2025-05-15-1745}
+}
+
+@misc{MWSL26symmetry,
+  author       = {Maryam Mudassar and Zhi-Yuan Wei and Alexander Schuckert and Michael J. Lawler and Michael J. Gullans and Daniel Gottesman},
+  title        = {{Symmetry-preserving quantum compilation}},
+  year         = {2026},
+  eprint       = {2610.03624},
+  archivePrefix= {arXiv}
+}
+
+@article{PJSE26unconditional,
+  author       = {N. Pirnay and S. Jerbi and J.-P. Seifert and J. Eisert},
+  title        = {{An unconditional distribution learning advantage with shallow quantum circuits}},
+  journal      = {npj Quantum Information},
+  volume       = {12},
+  pages        = {184},
+  year         = {2026},
+  doi          = {10.1038/s41534-026-01370-4},
+  eprint       = {2411.15548},
+  archivePrefix= {arXiv}
+}
+
+@article{PLCM25experimental,
+  author       = {Beatrice Polacchi and Dominik Leichtle and Gonzalo Carvacho and Giorgio Milani and Nicolò Spagnolo and Marc Kaplan and Elham Kashefi and Fabio Sciarrino},
+  title        = {{Experimental verifiable multiclient blind quantum computing on a Qline architecture}},
+  journal      = {Phys. Rev. Lett.},
+  volume       = {134},
+  pages        = {200603},
+  year         = {2025},
+  doi          = {10.1103/PhysRevLett.134.200603},
+  eprint       = {2407.09310},
+  archivePrefix= {arXiv}
+}
+
+@misc{PLDL25selectively,
+  author       = {Abbas Poshtvan and Oleksandra Lapiha and Mina Doosti and Dominik Leichtle and Luka Music and Elham Kashefi},
+  title        = {{Selectively Blind Quantum Computation}},
+  year         = {2025},
+  eprint       = {2504.17612},
+  archivePrefix= {arXiv}
+}
+
+@article{PWJ24grover,
+  author       = {Miloš Prokop and Petros Wallden and David Joseph},
+  title        = {{Grover's Oracle for the Shortest Vector Problem and Its Application in Hybrid Classical–Quantum Solvers}},
+  journal      = {IEEE Transactions on Quantum Engineering},
+  year         = {2024},
+  eprint       = {2402.13895},
+  archivePrefix= {arXiv},
+  doi          = {10.1109/TQE.2024.3501683}
+}
+
+@misc{RCEG26pac,
+  author       = {Pablo Rodriguez-Grasa and Matthias C. Caro and Jens Eisert and Elies Gil-Fuster and Franz J. Schreiber and Carlos Bravo-Prieto},
+  title        = {{A PAC-Bayesian approach to generalization for quantum models}},
+  year         = {2026},
+  eprint       = {2603.22964},
+  archivePrefix= {arXiv}
+}
+
+@article{RLP26automated,
+  author       = {Amy Rouillard and Matt Lourens and Francesco Petruccione},
+  title        = {{Automated quantum algorithm design using a domain-specific language}},
+  journal      = {EPJ Quantum Technology},
+  volume       = {13},
+  pages        = {27},
+  year         = {2026},
+  eprint       = {2503.08449},
+  archivePrefix= {arXiv},
+  doi          = {10.1140/epjqt/s40507-026-00472-4}
+}
+
+@misc{SCGH24fault,
+  author       = {Alexander Schuckert and Eleanor Crane and Alexey V. Gorshkov and Mohammad Hafezi and Michael J. Gullans},
+  title        = {{Fault-tolerant fermionic quantum computing}},
+  year         = {2024},
+  eprint       = {2411.08955},
+  archivePrefix= {arXiv}
+}
+
+@misc{SGK26private,
+  author       = {Tigran Sedrakyan and Frédéric Grosshans and Elham Kashefi},
+  title        = {{Private training in quantum machine learning}},
+  year         = {2026},
+  eprint       = {2606.29293},
+  archivePrefix= {arXiv}
+}
+
+@misc{SM19compiling,
+  author       = {Rahul P. Singh and A. Mandilara},
+  title        = {{Compiling universal quantum circuits}},
+  year         = {2019},
+  eprint       = {1908.03994},
+  archivePrefix= {arXiv}
+}
+
+@misc{SSRN26quantum,
+  author       = {Philippe Suchsland and Thomas Schuster and Manuel S. Rudolph and Nicholas Noll and Thomas E. O'Brien and Zlatko K. Minev},
+  title        = {{Quantum error mitigation from information dynamics}},
+  year         = {2026},
+  eprint       = {2609.31934},
+  archivePrefix= {arXiv}
+}
+
+@article{TMMS25learning,
+  author       = {Antonia Tsili and Georgios Maragkopoulos and Aikaterini Mandilara and Dimitris Syvridis},
+  title        = {Learning the N-Input Parity Function with a Single-Qubit and Single-Measurement Sampling},
+  journal      = {Electronics},
+  volume       = {14},
+  pages        = {901},
+  year         = {2025},
+  url          = {https://www.mdpi.com/2079-9292/14/5/901},
+  doi          = {10.3390/electronics14050901}
+}
+
+@misc{UCHA25when,
+  author       = {Varun Upreti and Ulysse Chabaud and Zoë Holmes and Armando Angrisani},
+  title        = {{When quantum resources backfire: Non-gaussianity and symplectic coherence in noisy bosonic circuits}},
+  year         = {2025},
+  eprint       = {2510.07264},
+  archivePrefix= {arXiv}
+}
+
+@article{WYHM13efficient,
+  author       = {Xiang-Bin Wang and Zong-Wen Yu and Jia-Zhong Hu and Adam Miranowicz and Franco Nori},
+  title        = {{Efficient tomography of quantum-optical Gaussian processes probed with a few coherent states}},
+  journal      = {Physical Review A},
+  volume       = {88},
+  pages        = {022101},
+  year         = {2013},
+  eprint       = {1304.6307},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/PhysRevA.88.022101}
+}
+
+@misc{WJFJ25towards,
+  author       = {Yunfei Wang and Ruoxi Jiang and Yingda Fan and Xiaowei Jia and Jens Eisert and Junyu Liu and Jin-Peng Liu},
+  title        = {{Towards efficient quantum algorithms for diffusion probabilistic models}},
+  year         = {2025},
+  eprint       = {2502.14252},
+  archivePrefix= {arXiv}
+}
+
+@article{WPHM22non,
+  author       = {Gregory A. L. White and Felix A. Pollock and Lloyd C. L. Hollenberg and Kavan Modi and Charles D. Hill},
+  title        = {{Non-Markovian Quantum Process Tomography}},
+  journal      = {PRX Quantum},
+  volume       = {3},
+  pages        = {020344},
+  year         = {2022},
+  eprint       = {2106.11722},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/PRXQuantum.3.020344}
+}
+
+@article{YADF25experimental,
+  author       = {Zhenghao Yin and Iris Agresti and Giovanni de Felice and Douglas Brown and Alexis Toumi and Ciro Pentangelo and Simone Piacentini and Andrea Crespi and Francesco Ceccarelli and Roberto Osellame and Bob Coecke and Philip Walther},
+  title        = {{Experimental quantum-enhanced kernel-based machine learning on a photonic processor}},
+  journal      = {Nature Photonics},
+  volume       = {19},
+  pages        = {1020--1027},
+  year         = {2025},
+  doi          = {10.1038/s41566-025-01682-5},
+  eprint       = {2407.20364},
+  archivePrefix= {arXiv}
+}
+
+@article{ZAM18quantum,
+  author       = {Y. Zhiyenbayev and V. M. Akulin and A. Mandilara},
+  title        = {{Quantum compiling with diffusive sets of gates}},
+  journal      = {Physical Review A},
+  volume       = {98},
+  pages        = {012325},
+  year         = {2018},
+  eprint       = {1708.08909},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/PhysRevA.98.012325}
+}
+
+@article{HKTA22provably,
+  author       = {Hsin-Yuan Huang and Richard Kueng and Giacomo Torlai and Victor V. Albert and John Preskill},
+  title        = {Provably efficient machine learning for quantum many-body problems},
+  journal      = {Science},
+  volume       = {377},
+  number       = {6613},
+  year         = {2022},
+  doi          = {10.1126/science.abk3333},
+  eprint       = {2106.12627},
+  archivePrefix= {arXiv}
+}
+
+@inproceedings{IPW26verifiable,
+  author       = {Matteo Inajetovic and Anna Pappa and Petros Wallden},
+  title        = {Verifiable Sampling for Delegated Generative Quantum Machine Learning},
+  booktitle    = {2026 IEEE 2nd International Conference on Quantum Artificial Intelligence (QAI 2026)},
+  year         = {2026},
+  note         = {Accepted},
+  eprint       = {2610.13211},
+  archivePrefix= {arXiv}
+}
+
+@misc{BKZ25fermionic,
+  author       = {Bence Bakó and Zoltán Kolarovszki and Zoltán Zimborás},
+  title        = {Fermionic Born Machines: Classical training of quantum generative models based on Fermion Sampling},
+  year         = {2025},
+  eprint       = {2511.13844},
+  archivePrefix= {arXiv}
+}
+
+@misc{KBOO26generative,
+  author       = {Zoltán Kolarovszki and Bence Bakó and Michał Oszmaniec and Changhun Oh and Zoltán Zimborás},
+  title        = {Generative modeling with Gaussian Boson Sampling: classically trainable Bosonic Born Machines},
+  year         = {2026},
+  eprint       = {2603.11195},
+  archivePrefix= {arXiv}
+}
+
+@misc{CFRT26train,
+  author       = {Giulio Crognaletti and Joachim Favre and Mattia Robbiano and Cenk Tüysüz and Mario Herrero-Gonzalez and Manuel S. Rudolph and Ricard Puig and Zoltán Zimborás and Zoë Holmes},
+  title        = {Train classically, deploy classically: spoofing quantum generative modeling?},
+  year         = {2026},
+  eprint       = {2612.00529},
+  archivePrefix= {arXiv}
+}
+
+@article{BNHK26problem,
+  author       = {Bence Bakó and Dániel T. R. Nagy and Péter Hága and Zsófia Kallus and Zoltán Zimborás},
+  title        = {Problem-informed graphical quantum generative learning},
+  journal      = {Quantum Science and Technology},
+  volume       = {11},
+  pages        = {035012},
+  year         = {2026},
+  eprint       = {2405.14072},
+  archivePrefix= {arXiv},
+  doi          = {10.1088/2058-9565/ae73b0}
+}
+
+@article{NCBH25hybrid,
+  author       = {Dániel T. R. Nagy and Csaba Czabán and Bence Bakó and Péter Hága and Zsófia Kallus and Zoltán Zimborás},
+  title        = {Hybrid quantum-classical reinforcement learning in latent observation spaces},
+  journal      = {Quantum Machine Intelligence},
+  volume       = {7},
+  pages        = {88},
+  year         = {2025},
+  eprint       = {2410.18284},
+  archivePrefix= {arXiv},
+  doi          = {10.1007/s42484-025-00306-z}
+}
+
+@article{TBNV25quantum,
+  author       = {Zsolt I. Tabi and Bence Bakó and Dániel T. R. Nagy and Péter Vaderna and Zsófia Kallus and Péter Hága and Zoltán Zimborás},
+  title        = {Quantum-Classical Autoencoder Architectures for End-to-End Radio Communication},
+  journal      = {IEEE Access},
+  volume       = {13},
+  pages        = {82181},
+  year         = {2025},
+  eprint       = {2405.18105},
+  archivePrefix= {arXiv},
+  doi          = {10.1109/ACCESS.2025.3566207}
+}
+
+@misc{RH26exploiting,
+  author       = {Manuel S. Rudolph and Zoë Holmes},
+  title        = {Exploiting system geometry and spatial Markovianity to simulate quantum circuits},
+  year         = {2026},
+  eprint       = {2612.06180},
+  archivePrefix= {arXiv}
+}
+
+@misc{MGWH26sampling,
+  author       = {Michele Minervini and Josh Goldman and Mark M. Wilde and Zoë Holmes and Manuel S. Rudolph},
+  title        = {Sampling from Pauli Representations of Quantum States},
+  year         = {2026},
+  eprint       = {2612.06260},
+  archivePrefix= {arXiv}
+}
+
+@article{BGBW18encoding,
+  author       = {Ryan Babbush and Craig Gidney and Dominic W. Berry and Nathan Wiebe and Jarrod McClean and Alexandru Paler and Austin Fowler and Hartmut Neven},
+  title        = {Encoding Electronic Spectra in Quantum Circuits with Linear T Complexity},
+  journal      = {Physical Review X},
+  volume       = {8},
+  pages        = {041015},
+  year         = {2018},
+  eprint       = {1805.03662},
+  archivePrefix= {arXiv},
+  doi          = {10.1103/PhysRevX.8.041015}
+}
+
+@article{LKS18trading,
+  author       = {Guang Hao Low and Vadym Kliuchnikov and Luke Schaeffer},
+  title        = {Trading T Gates for Dirty Qubits in State Preparation and Unitary Synthesis},
+  journal      = {Quantum},
+  volume       = {8},
+  pages        = {1375},
+  year         = {2024},
+  eprint       = {1812.00954},
+  archivePrefix= {arXiv},
+  doi          = {10.22331/q-2024-06-17-1375}
+}
+
+@article{BGMM19qubitization,
+  author       = {Dominic W. Berry and Craig Gidney and Mario Motta and Jarrod R. McClean and Ryan Babbush},
+  title        = {Qubitization of Arbitrary Basis Quantum Chemistry Leveraging Sparsity and Low Rank Factorization},
+  journal      = {Quantum},
+  volume       = {3},
+  pages        = {208},
+  year         = {2019},
+  eprint       = {1902.02134},
+  archivePrefix= {arXiv},
+  doi          = {10.22331/q-2019-12-02-208}
 }
