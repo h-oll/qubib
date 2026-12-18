@@ -13021,8 +13021,8 @@ pages[normalize_page_numbers]
   title        = {Learning Properties of Quantum States Without the I.I.D. Assumption},
   journal      = {CoRR},
   year         = 2024,
-  url          = {http://arxiv.org/abs/2401.16922v1},
-  abstract     = {We develop a framework for learning properties of quantum states beyond the assumption of independent and identically distributed (i.i.d.) input states. We prove that, given any learning problem (under reasonable assumptions), an algorithm designed for i.i.d. input states can be adapted to handle input states of any nature, albeit at the expense of a polynomial increase in copy complexity. Furthermore, we establish that algorithms which perform non-adaptive incoherent measurements can be extended to encompass non-i.i.d. input states while maintaining comparable error probabilities. This allows us, among others applications, to generalize the classical shadows of Huang, Kueng, and Preskill to the non-i.i.d. setting at the cost of a small loss in efficiency. Additionally, we can efficiently verify any pure state using Clifford measurements, in a way that is independent of the ideal state. Our main techniques are based on de Finetti-style theorems supported by tools from information theory. In particular, we prove a new randomized local de Finetti theorem that can be of independent interest.},
+  url          = {http://arxiv.org/abs/2401.16922v2},
+  abstract     = {We develop a framework for learning properties of quantum states beyond the assumption of independent and identically distributed (i.i.d.) input states. We prove that, given any learning problem (under reasonable assumptions), an algorithm designed for i.i.d. input states can be adapted to handle input states of any nature, albeit at the expense of a polynomial increase in training data size (aka sample complexity). Importantly, this polynomial increase in sample complexity can be substantially improved to polylogarithmic if the learning algorithm in question only requires non-adaptive, single-copy measurements. Among other applications, this allows us to generalize the classical shadow framework to the non-i.i.d. setting while only incurring a comparatively small loss in sample efficiency. We use rigorous quantum information theory to prove our main results. In particular, we leverage permutation invariance and randomized single-copy measurements to derive a new quantum de Finetti theorem that mainly addresses measurement outcome statistics and, in turn, scales much more favorably in Hilbert space dimension.},
   archivePrefix= {arXiv},
   eprint       = {2401.16922},
   primaryClass = {quant-ph},
@@ -37514,4 +37514,34 @@ pages[normalize_page_numbers]
   eprint       = {1902.02134},
   archivePrefix= {arXiv},
   doi          = {10.22331/q-2019-12-02-208}
+}
+
+@article{LALP21temporal,
+  author       = {Bryan Lim and Sercan {\"O}. Ar{\i}k and Nicolas Loeff and Tomas Pfister},
+  title        = {{Temporal Fusion Transformers for interpretable multi-horizon time series forecasting}},
+  journal      = {International Journal of Forecasting},
+  volume       = {37},
+  number       = {4},
+  pages        = {1748--1764},
+  year         = {2021},
+  eprint       = {1912.09363},
+  archivePrefix= {arXiv},
+  doi          = {10.1016/j.ijforecast.2021.03.012}
+}
+
+@article{LZH23robust,
+  author       = {Li, Zihao and Zhu, Huangjun and Hayashi, Masahito},
+  title        = {Robust and efficient verification of graph states in blind measurement-based quantum computation},
+  journal      = {npj Quantum Information},
+  year         = 2023,
+  volume       = 9,
+  number       = 1,
+  pages        = 115,
+  doi          = {10.1038/s41534-023-00783-9},
+  url          = {http://arxiv.org/abs/2305.10742v2},
+  abstract     = {Blind quantum computation (BQC) is a secure quantum computation method that protects the privacy of clients. Measurement-based quantum computation (MBQC) is a promising approach for realizing BQC. To obtain reliable results in blind MBQC, it is crucial to verify whether the resource graph states are accurately prepared in the adversarial scenario. However, previous verification protocols for this task are too resource consuming or noise susceptible to be applied in practice. Here, we propose a robust and efficient protocol for verifying arbitrary graph states with any prime local dimension in the adversarial scenario, which leads to a robust and efficient protocol for verifying the resource state in blind MBQC. Our protocol requires only local Pauli measurements and is thus easy to realize with current technologies. Nevertheless, it can achieve the optimal scaling behaviors with respect to the system size and the target precision as quantified by the infidelity and significance level, which has never been achieved before. Notably, our protocol can exponentially enhance the scaling behavior with the significance level.},
+  archivePrefix= {arXiv},
+  eprint       = {2305.10742},
+  primaryClass = {quant-ph},
+  file         = {~/bibliotheca/capsa/LZH23robust.pdf}
 }
